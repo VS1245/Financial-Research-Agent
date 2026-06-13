@@ -1,0 +1,14 @@
+httpx
+langchain-core
+langchain-google-genai
+langchain-ollama
+langchain-openai
+langgraph
+matplotlib
+neuralforecast
+numpy
+prefect
+python-dotenv
+scipy
+tavily-python
+yfinance

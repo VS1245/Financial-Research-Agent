@@ -1,0 +1,22 @@
+[project]
+name = "financial-engine"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28.1",
+    "langchain-core>=1.4.2",
+    "langchain-google-genai>=4.2.4",
+    "langchain-ollama>=1.1.0",
+    "langchain-openai>=1.2.2",
+    "langgraph>=1.2.4",
+    "matplotlib>=3.10.9",
+    "neuralforecast>=3.1.9",
+    "numpy>=2.4.6",
+    "prefect>=3.7.4",
+    "python-dotenv>=1.2.2",
+    "scipy>=1.17.1",
+    "tavily-python>=0.7.25",
+    "yfinance>=1.4.1",
+]
